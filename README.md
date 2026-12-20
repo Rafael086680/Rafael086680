@@ -8,7 +8,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F5F5&width=435&lines=Ol%C3%A1%2C+me+chamo+Rafael!)](https://git.io/typing-svg)
 
 <div align="center">
-  Estudante de Engenharia de Software, focado em Front-End, Back-End e UI/UX.
+  Estudante de Engenharia de Software, focado em Front-End, Back-End e UI/UX. 
 </div>
 
 <div align = "center">
